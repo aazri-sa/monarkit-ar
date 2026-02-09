@@ -1,0 +1,180 @@
+.whyUs {
+    background: linear-gradient(180deg, var(--surface) 0%, #ffffff 100%);
+}
+
+.sectionHeader {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.sectionHeader h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.sectionDesc {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.reasonsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.reasonCard {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out forwards;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.reasonCard:hover {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.iconWrapper {
+    margin-bottom: 1.5rem;
+}
+
+.icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    box-shadow: var(--shadow-lg);
+    transition: all 0.3s ease;
+}
+
+.reasonCard:hover .icon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: var(--shadow-xl), var(--shadow-glow);
+}
+
+.reasonCard h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+}
+
+.description {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.featuresList {
+    list-style: none;
+    padding: 0;
+    text-align: right;
+}
+
+.featuresList li {
+    padding: 0.5rem 0;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.bullet {
+    color: var(--primary);
+    font-weight: bold;
+    flex-shrink: 0;
+    margin-top: 0.2rem;
+}
+
+.ctaBox {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: var(--gradient-hero);
+    border-radius: 2rem;
+    box-shadow: var(--shadow-xl);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.ctaBox::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: repeating-linear-gradient(45deg,
+            transparent,
+            transparent 10px,
+            rgba(255, 255, 255, 0.03) 10px,
+            rgba(255, 255, 255, 0.03) 20px);
+    animation: slide 20s linear infinite;
+}
+
+@keyframes slide {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    100% {
+        transform: translate(50px, 50px);
+    }
+}
+
+.ctaBox h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 10;
+}
+
+.ctaBox p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+    position: relative;
+    z-index: 10;
+}
+
+.ctaBox .btn {
+    position: relative;
+    z-index: 10;
+    font-size: 1.125rem;
+    padding: 1rem 3rem;
+    background: white;
+    color: var(--primary);
+}
+
+.ctaBox .btn:hover {
+    background: var(--surface);
+    color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+    .reasonsGrid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .ctaBox {
+        padding: 3rem 1.5rem;
+    }
+
+    .ctaBox h3 {
+        font-size: 1.5rem;
+    }
+
+    .ctaBox p {
+        font-size: 1rem;
+    }
+}

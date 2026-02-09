@@ -1,0 +1,26 @@
+{
+  "name": "MONARK IT - وكالة تطوير الويب والتطبيقات والذكاء الاصطناعي",
+  "short_name": "MONARK IT",
+  "description": "وكالة تطوير ويب متخصصة في المغرب. خبرة تزيد عن 14 عامًا في تطوير حلول مخصصة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0066ff",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
