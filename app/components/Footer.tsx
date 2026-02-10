@@ -10,7 +10,7 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
                     <div className="justify-center" dir="rtl">
                         <h3 className="text-2xl font-bold mb-4 flex justify-center">
-                            <img src="/medias/footer-logo.svg" alt="Logo" className="w-30 h-20 flex justify-center" />
+                            <img src="/ar/medias/footer-logo.svg" alt="Logo" className="w-30 h-20 flex justify-center" />
                         </h3>
                     </div>
 

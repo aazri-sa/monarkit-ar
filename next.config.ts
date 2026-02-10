@@ -5,6 +5,7 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   compress: true,
+  basePath: '/ar',
 
   images: {
     formats: ['image/avif', 'image/webp'],

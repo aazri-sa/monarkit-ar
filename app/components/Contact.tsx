@@ -45,7 +45,7 @@ export default function Contact() {
         };
 
         try {
-            const response = await fetch('/api/send-email', {
+            const response = await fetch('ar/api/send-email', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

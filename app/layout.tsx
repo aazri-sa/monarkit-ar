@@ -21,6 +21,11 @@ export const metadata: Metadata = {
   description: "MONARKIT هي وكالة تطوير ويب متخصصة في تطوير الويب والتطبيقات المحمولة مقرها في المغرب. خبرة تزيد عن 14 عامًا في تطوير حلول مخصصة.",
   keywords: ["تطوير ويب", "تطبيقات محمولة", "ذكاء اصطناعي", "مراكش", "المغرب", "تطوير مخصص"],
   authors: [{ name: "MONARK IT" }],
+  icons: {
+    icon: "/ar/medias/monarkit-favicon.png",
+    shortcut: "/ar/medias/monarkit-favicon.png",
+    apple: "/ar/medias/monarkit-favicon.png",
+  },
   openGraph: {
     title: "MONARK IT | وكالة تطوير الويب والتطبيقات والذكاء الاصطناعي",
     description: "MONARKIT هي وكالة تطوير ويب متخصصة في تطوير الويب والتطبيقات المحمولة مقرها في المغرب",
@@ -55,7 +60,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl">
       <head>
-        <link rel="manifest" href="/manifest.json" />
+        <link rel="manifest" href="/ar/manifest.json" />
         <meta name="theme-color" content="#0066ff" />
       </head>
       <body

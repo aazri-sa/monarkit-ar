@@ -33,7 +33,7 @@ export default function Hero() {
                                 playsInline
                                 className="w-full h-auto bg-transparent"
                             >
-                                <source src="/medias/monarkit.mp4" type="video/mp4" />
+                                <source src="/ar/medias/monarkit.mp4" type="video/mp4" />
                                 متصفحك لا يدعم تشغيل الفيديو.
                             </video>
                         </div>
