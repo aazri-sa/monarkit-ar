@@ -1,8 +1,10 @@
+import { Clock9, HeartHandshake, MessageCircleIcon, Rocket, ShieldCheck, Trophy } from "lucide-react";
+
 const reasons = [
     {
         title: 'التعاون الشخصي',
         description: 'يعمل فريقنا شخصيًا مع ذكاء تقني جماعي حقيقي. نتفوق على الفرق البعيدة بفضل تعاوننا الدائم وجهًا لوجه.',
-        icon: '🤝',
+        icon: <HeartHandshake width={40} height={40} />,
         features: [
             'فريق متواجد فعليًا في مكتب واحد',
             'تواصل مستمر ومباشر',
@@ -12,7 +14,7 @@ const reasons = [
     {
         title: 'نتحدث نفس اللغة',
         description: 'فريق يتحدث العربية والفرنسية والإنجليزية. لا سوء فهم في الجوانب التقنية، ولا "ضياع في الترجمة" في احتياجاتك.',
-        icon: '💬',
+        icon: <MessageCircleIcon width={40} height={40} />,
         features: [
             'فريق متعدد اللغات',
             'فهم كامل للمتطلبات التقنية',
@@ -22,7 +24,7 @@ const reasons = [
     {
         title: 'نفس المنطقة، نفس الإيقاع',
         description: 'اجتماعات المشروع في الساعة 9 صباحًا كما عندك. لا فرق زمني يؤخر القرارات. متاحون خلال ساعات عملك.',
-        icon: '⏰',
+        icon: <Clock9 width={40} height={40} />,
         features: [
             'توافق زمني كامل مع أوروبا',
             'توفر فوري أثناء ساعات العمل',
@@ -32,7 +34,7 @@ const reasons = [
     {
         title: 'خبرة 14+ عامًا',
         description: 'أكثر من 14 عامًا من الخبرة في تطوير حلول مبتكرة للشركات والمشاريع الناشئة في مختلف القطاعات.',
-        icon: '🏆',
+        icon: <Trophy width={40} height={40} />,
         features: [
             '100+ مشروع ناجح',
             'خبرة في قطاعات متعددة',
@@ -42,7 +44,7 @@ const reasons = [
     {
         title: 'تقنيات حديثة',
         description: 'نستخدم أحدث التقنيات والأطر: React، Next.js، Node.js، Python، AI/ML، Cloud Infrastructure وأكثر.',
-        icon: '🚀',
+        icon: <Rocket width={40} height={40} />,
         features: [
             'Stack تقني حديث ومتطور',
             'تحديث مستمر للمهارات',
@@ -52,7 +54,7 @@ const reasons = [
     {
         title: 'دعم مستمر',
         description: 'لا نتركك بعد الإطلاق. دعم فني متواصل، تحديثات منتظمة، وصيانة استباقية لضمان نجاح مشروعك.',
-        icon: '🛡️',
+        icon: <ShieldCheck width={40} height={40} />,
         features: [
             'دعم 24/7 متاح',
             'تحديثات وتحسينات مستمرة',
@@ -81,8 +83,10 @@ export default function WhyUs() {
                             className="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-2"
                             style={{ animationDelay: `${index * 0.1}s` }}
                         >
-                            <div className="flex justify-center mb-6">
-                                <span className="text-5xl">{reason.icon}</span>
+                            <div className="flex justify-start mb-6">
+                                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br from-[var(--secondary)] to-[#D3EDFD] text-white flex items-center justify-center mb-6 text-3xl`}>
+                                    {reason.icon}
+                                </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-4 text-center" dir="rtl">{reason.title}</h3>
                             <p className="text-gray-600 mb-6 text-center leading-relaxed" dir="rtl">{reason.description}</p>

@@ -103,13 +103,13 @@ export default function Contact() {
                                 <div className="text-3xl text-[var(--pink)]"><Phone /></div>
                                 <div className="text-right flex-1">
                                     <h4 className="font-semibold text-lg mb-1">الهاتف</h4>
-                                    <a href="tel:+33972561256" className="text-[var(--primary)] hover:underline">
+                                    <a href="tel:+33972561256" className="text-[var(--primary)] hover:underline" dir="ltr">
                                         +(33) 972561256
                                     </a> {" / "}
-                                    <a href="tel:+212808503103" className="text-[var(--primary)] hover:underline">
+                                    <a href="tel:+212808503103" className="text-[var(--primary)] hover:underline" dir="ltr">
                                         +(212) 808503103
                                     </a>{" / "}
-                                    <a href="tel:+212666778023" className="text-[var(--primary)] hover:underline">
+                                    <a href="tel:+212666778023" className="text-[var(--primary)] hover:underline" dir="ltr">
                                         +(212) 666778023
                                     </a>
                                 </div>
@@ -119,9 +119,12 @@ export default function Contact() {
                                 <div className="text-3xl text-[var(--pink)]"><MapPinned /></div>
                                 <div className="text-right flex-1">
                                     <h4 className="font-semibold text-lg mb-1">العنوان</h4>
-                                    <p className="text-gray-600">مركز الأعمال بيرجيس
+                                    <p className="text-gray-600 mb-2">- مركز الأعمال بيرجيس
                                         العمارة 3 بيرجيس، المكتب 18، شارع مولاي عبد الله
                                         <br /> مراكش - المغرب</p>
+                                    <p className="text-gray-600">
+                                       - الوحدة 210-88، الطابق الثاني، مبنى Tech2، واحة قطر للعلوم والتكنولوجيا – الدوحة
+                                    </p>
                                 </div>
                             </div>
                         </div>
