@@ -80,7 +80,6 @@ export default function Footer() {
                             <li><Link href="https://www.monarkit.qa/" target='_blank' className="text-gray-400 hover:text-white transition-colors">مونارك لتقنية المعلومات الخليج</Link></li>
                             <li><Link href="https://integration.monarkit.net/" target='_blank' className="text-gray-400 hover:text-white transition-colors">الشراكة مع ZOHO</Link></li>
                             <li><Link href="https://app-estimator.com/" target="_blank" className="text-gray-400 hover:text-white transition-colors">تقدير المشروع</Link></li>
-                            <li><Link href="https://www.cbi.eu/projects/morocco-ito/" target="_blank" className="text-gray-400 hover:text-white transition-colors">مشروع ITO المغرب - CBI</Link></li>
                         </ul>
                     </div>
                 </div>
