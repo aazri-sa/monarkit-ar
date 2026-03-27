@@ -102,11 +102,17 @@ export default function WhyUs() {
                     ))}
                 </div>
 
-                <div className="bg-gradient-to-r from-blue-600 to-blue-800 rounded-3xl p-12 text-center text-white" dir="rtl">
+                <div className="bg-gradient-to-r from-blue-600 to-blue-800 rounded-3xl p-8 md:p-12 text-white text-center shadow-xl" dir="rtl">
                     <h3 className="text-3xl font-bold mb-4">مستعد لبدء مشروعك؟</h3>
-                    <p className="text-xl mb-8 opacity-90">دعنا نحول فكرتك إلى واقع رقمي ناجح</p>
-                    <a href="#contact" className="inline-block px-10 py-4 bg-white text-blue-600 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-all duration-300 hover:-translate-y-1 shadow-lg">
-                        احصل على استشارة مجانية
+                    <p className="text-xl">
+                        تطبيق جوال، ويب أو موقع إلكتروني: أداتنا الذكية تقدّم تقديرًا واقعيًا لمشروعك، استنادًا إلى خبرتنا التي تمتد 14 عامًا.
+                    </p>
+                    <a href="https://app-estimator.com/en"
+                        className="inline-block mt-8 px-8 py-4 bg-white text-[var(--primary)] rounded-lg font-bold text-lg hover:bg-gray-50 transition-colors"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        إبدأ الآن!
                     </a>
                 </div>
             </div>

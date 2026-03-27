@@ -31,7 +31,7 @@ export default function Header() {
                 <div className="flex items-center justify-between h-20">
                     <Link href="/" className="text-2xl font-bold z-50">
                         <span className="gradient-text">
-                            <img src="/ar/medias/logo.svg" alt="Logo" className="h-8" />
+                            <img src="/ar/medias/logo-monarkit.svg" alt="Logo" className="h-14" />
                         </span>
                     </Link>
 

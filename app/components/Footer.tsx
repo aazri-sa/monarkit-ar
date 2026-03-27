@@ -10,21 +10,9 @@ export default function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
                     <div className="justify-center" dir="rtl">
                         <h3 className="text-2xl font-bold mb-4 flex justify-center">
-                            <img src="/ar/medias/footer-logo.svg" alt="Logo" className="w-30 h-20 flex justify-center" />
+                            <img src="/ar/medias/logo-footer-white.svg" alt="Logo" className="w-30 h-20 flex justify-center" />
                         </h3>
-                    </div>
-
-                    <div className="text-right" dir="rtl">
-                        <h4 className="text-lg font-bold mb-4">اتصل بنا</h4>
-                        <ul className="space-y-2">
-                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href='mailto:contact@monarkit.net'>contact@monarkit.net</a></p></li>
-                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href="tel:+33972561256" dir="ltr">+(33) 972561256</a></p></li>
-                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href='tel:+212808503103' dir="ltr">+(212) 808503103</a></p></li>
-                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href="tel:+212666778023" dir="ltr">+(212) 666778023</a></p></li>
-                            <li><p className="text-gray-400 hover:text-white transition-colors flex align-center" dir='rtl'>📍 مركز بيرجيس، الطابق الخامس، المكتب 18، مراكش</p></li>
-                            <li><p className="text-gray-400 hover:text-white transition-colors flex align-center">📍 الوحدة 210-88، الطابق الثاني، مبنى Tech2، واحة قطر للعلوم والتكنولوجيا – الدوحة</p></li>
-                        </ul>
-                        <div className="flex gap-4 py-4 justify-start">
+                        <div className="flex gap-4 py-4 justify-center">
                             <a href="https://www.facebook.com/Monarkit.net" target='_blank' aria-label="Facebook" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
                                 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="14" height="14" viewBox="0 0 14 14"><svg width="14" height="15" viewBox="0 0 14 15" fill="none" x="0" y="-1">
                                     <path d="M14.001 0.779816C13.9943 0.567598 13.9045 0.366443 13.751 0.219757C13.5968 0.0944084 13.4088 0.0180919 13.211 3.06527e-05H0.780988C0.569926 -0.00177921 0.366096 0.0766159 0.210981 0.219757C0.140396 0.294375 0.0854551 0.382373 0.04939 0.478546C0.0133249 0.57472 -0.00312699 0.677185 0.000989143 0.779816V13.2198C-0.00429201 13.3225 0.0116146 13.4257 0.0477421 13.522C0.0838695 13.6183 0.139436 13.7059 0.210981 13.7798C0.282243 13.8584 0.370917 13.9193 0.469892 13.9576C0.568866 13.9958 0.675402 14.0104 0.780988 14H7.46098V8.56009H5.62098V6.46976H7.43098V4.91019C7.3949 4.54133 7.43999 4.16895 7.56306 3.81937C7.68613 3.46978 7.88419 3.15117 8.14338 2.88626C8.40257 2.62135 8.71658 2.41634 9.0634 2.28568C9.41021 2.15501 9.78143 2.10189 10.151 2.12991C10.781 2.12991 11.341 2.12997 11.781 2.18997V4.10013H10.651C10.4989 4.07918 10.344 4.09356 10.1983 4.14212C10.0526 4.19068 9.92011 4.27188 9.81099 4.37991C9.66293 4.60047 9.5958 4.86547 9.62098 5.12991V6.46976H11.721L11.431 8.56009H9.62098V14H13.181C13.286 14.0048 13.3909 13.9876 13.4891 13.9497C13.5872 13.9119 13.6764 13.8539 13.751 13.7798C13.8864 13.6239 13.9641 13.4261 13.971 13.2198L14.001 0.779816Z" fill="#F27A9E" />
@@ -48,6 +36,18 @@ export default function Footer() {
                                 </svg>
                             </a>
                         </div>
+                    </div>
+
+                    <div className="text-right" dir="rtl">
+                        <h4 className="text-lg font-bold mb-4">اتصل بنا</h4>
+                        <ul className="space-y-2">
+                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href='mailto:contact@monarkit.net'>contact@monarkit.net</a></p></li>
+                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href="tel:+33972561256" dir="ltr">+(33) 972561256</a></p></li>
+                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href='tel:+212808503103' dir="ltr">+(212) 808503103</a></p></li>
+                            <li><p className="text-gray-400 hover:text-white transition-colors"><a href="tel:+212666778023" dir="ltr">+(212) 666778023</a></p></li>
+                            <li><p className="text-gray-400 hover:text-white transition-colors flex align-center" dir='rtl'>📍 مركز بيرجيس، الطابق الخامس، المكتب 18، مراكش</p></li>
+                            <li><p className="text-gray-400 hover:text-white transition-colors flex align-center">📍 الوحدة 210-88، الطابق الثاني، مبنى Tech2، واحة قطر للعلوم والتكنولوجيا – الدوحة</p></li>
+                        </ul>
                     </div>
 
                     <div className="text-right" dir="rtl">
@@ -80,6 +80,7 @@ export default function Footer() {
                             <li><Link href="https://www.monarkit.qa/" target='_blank' className="text-gray-400 hover:text-white transition-colors">مونارك لتقنية المعلومات الخليج</Link></li>
                             <li><Link href="https://integration.monarkit.net/" target='_blank' className="text-gray-400 hover:text-white transition-colors">الشراكة مع ZOHO</Link></li>
                             <li><Link href="https://app-estimator.com/" target="_blank" className="text-gray-400 hover:text-white transition-colors">تقدير المشروع</Link></li>
+                            <li><Link href="https://www.cbi.eu/projects/morocco-ito/" target="_blank" className="text-gray-400 hover:text-white transition-colors" rel="nofollow">مشروع ITO المغرب - CBI</Link></li>
                         </ul>
                     </div>
                 </div>

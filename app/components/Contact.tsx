@@ -82,10 +82,10 @@ export default function Contact() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
                     <div className="text-right" dir="rtl">
                         <h2 className="text-4xl md:text-3xl font-bold mb-6 text-[var(--primary)]">
-                            احصل على تقدير لمشروعك في دقائق!
+                            لنناقش مشروعك!
                         </h2>
                         <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                            تطبيق محمول، ويب أو موقع ويب: أداتنا الذكية توفر تقديراً واقعياً لمشروعك، بناءً على 14 عامًا من خبرتنا.
+                        تعاون مع خبراء يدركون تحديات قطاعك فوراً. نحن نفهم لغة عملك ونحول رؤيتك إلى واقع ملموس.
                         </p>
 
                         <div className="space-y-6 mb-8">
